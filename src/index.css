@@ -1615,3 +1615,33 @@ body {
     transform: none;
   }
 }
+
+/* GitHub activity compact refinement */
+.github-activity {
+  max-width: 54rem;
+  margin-top: clamp(2.25rem, 5vw, 3.5rem);
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.github-activity-heading h3 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+}
+
+.github-activity-total {
+  margin: 1.1rem 0 0.8rem;
+}
+
+.github-activity-grid {
+  gap: 0.22rem;
+}
+
+.github-activity-week {
+  grid-template-rows: repeat(7, 0.68rem);
+  gap: 0.22rem;
+}
+
+.github-activity-day {
+  width: 0.68rem;
+  height: 0.68rem;
+  border-radius: 0.18rem;
+}
