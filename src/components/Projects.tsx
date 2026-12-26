@@ -7,6 +7,7 @@ import {
   FaTimes,
 } from "react-icons/fa";
 import { projects, type Project } from "../data/portfolio";
+import GitHubActivity from "./GitHubActivity";
 
 const Projects = () => {
   const trackRef = useRef<HTMLDivElement>(null);
@@ -200,6 +201,8 @@ const Projects = () => {
             />
           ))}
         </div>
+
+        <GitHubActivity />
       </div>
 
       {selectedProject && (
