@@ -1,7 +1,7 @@
 export type SkillCategory =
     | "Frontend"
     | "Backend"
-    | "Dati API"
+    | "Dati e API"
     | "Strumenti"
     | "Altri Linguaggi";
 
@@ -33,24 +33,23 @@ export const skills: Skill[] = [
     },
     {
         id: "typescript",
-        name: "Typescript",
+        name: "TypeScript",
         category: "Frontend",
-        description:
-            "Tipi, interfacce e controllo degli errori in progetti React.",
+        description: "Tipi, interfacce e controllo degli errori in progetti React.",
         metrics: [
-            { label: "basic", value: 100 },
+            { label: "Basic", value: 100 },
             { label: "Intermediate", value: 100 },
             { label: "Advanced", value: 100 },
         ],
     },
     {
         id: "javascript",
-        name: "Javascript",
+        name: "JavaScript",
         category: "Frontend",
         description:
             "JavaScript moderno, funzioni, async, manipolazione del DOM e programmazione a oggetti.",
         metrics: [
-            { label: "basic", value: 85 },
+            { label: "Basic", value: 85 },
             { label: "Intermediate", value: 80 },
             { label: "Advanced", value: 100 },
         ],
@@ -59,34 +58,32 @@ export const skills: Skill[] = [
         id: "redux",
         name: "Redux",
         category: "Frontend",
-        description:
-            "Gestione dello stato globale con slice, azioni e reducer.",
+        description: "Gestione dello stato globale con slice, azioni e reducer.",
         metrics: [
-            { label: "basic", value: 100 },
+            { label: "Basic", value: 100 },
             { label: "Intermediate", value: 100 },
             { label: "Advanced", value: 100 },
         ],
     },
     {
         id: "html",
-        name: "Html",
+        name: "HTML",
         category: "Frontend",
         description:
             "Struttura delle pagine web con tag semantici e accessibilità base.",
         metrics: [
-            { label: "basic", value: 90 },
+            { label: "Basic", value: 90 },
             { label: "Intermediate", value: 76 },
             { label: "Advanced", value: 76 },
         ],
     },
     {
         id: "css",
-        name: "Css",
+        name: "CSS",
         category: "Frontend",
-        description:
-            "Stile delle pagine, layout responsive e animazioni con CSS.",
+        description: "Stile delle pagine, layout responsive e animazioni con CSS.",
         metrics: [
-            { label: "basic", value: 58 },
+            { label: "Basic", value: 58 },
             { label: "Intermediate", value: 93 },
             { label: "Advanced", value: 100 },
         ],
@@ -98,31 +95,31 @@ export const skills: Skill[] = [
         description:
             "Framework CSS per creare interfacce responsive in modo rapido.",
         metrics: [
-            { label: "basic", value: 93 },
+            { label: "Basic", value: 93 },
             { label: "Intermediate", value: 100 },
             { label: "Advanced", value: 100 },
         ],
     },
     {
-        id: "saas",
-        name: "Saas",
+        id: "sass",
+        name: "Sass",
         category: "Frontend",
         description:
             "Preprocessore CSS per variabili, nesting e mixin riutilizzabili.",
         metrics: [
-            { label: "basic", value: 100 },
+            { label: "Basic", value: 100 },
             { label: "Intermediate", value: 100 },
             { label: "Advanced", value: 100 },
         ],
     },
     {
         id: "api-rest",
-        name: "API-REST",
-        category: "Dati API",
+        name: "API REST",
+        category: "Dati e API",
         description:
             "Chiamate a servizi esterni con fetch, gestione di risposte ed errori con try e catch.",
         metrics: [
-            { label: "basic", value: 80 },
+            { label: "Basic", value: 80 },
             { label: "Intermediate", value: 90 },
             { label: "Advanced", value: 100 },
         ],
@@ -134,7 +131,7 @@ export const skills: Skill[] = [
         description:
             "Git e GitHub per versionare i progetti, Visual Studio Code per lo sviluppo, Postman per testare le API e Node.js per eseguire strumenti e applicazioni JavaScript.",
         metrics: [
-            { label: "basic", value: 90 },
+            { label: "Basic", value: 90 },
             { label: "Intermediate", value: 85 },
             { label: "Advanced", value: 95 },
         ],
@@ -146,7 +143,7 @@ export const skills: Skill[] = [
         description:
             "Basi di programmazione e programmazione a oggetti in Python, con interfacce semplici e piccoli giochi.",
         metrics: [
-            { label: "basic", value: 80 },
+            { label: "Basic", value: 80 },
             { label: "Intermediate", value: 60 },
             { label: "Advanced", value: 50 },
         ],
@@ -158,7 +155,7 @@ export const skills: Skill[] = [
         description:
             "Basi di programmazione e programmazione a oggetti in C++, con funzioni, puntatori, vector e piccoli programmi.",
         metrics: [
-            { label: "basic", value: 75 },
+            { label: "Basic", value: 75 },
             { label: "Intermediate", value: 65 },
             { label: "Advanced", value: 55 },
         ],
@@ -188,7 +185,12 @@ export const profileData = {
         "Percentuali di avanzamento e autovalutazione, aggiornate durante il percorso.",
 };
 
-export type ProjectCategory = "React" | "JavaScript" | "HTML/CSS" | "Python" | "C++";
+export type ProjectCategory =
+    | "React"
+    | "JavaScript"
+    | "HTML/CSS"
+    | "Python"
+    | "C++";
 
 export type Project = {
     id: string;
@@ -211,7 +213,7 @@ export const projects: Project[] = [
         slug: "spotify-clone-refactor",
         title: "Spotify Clone Refactor",
         category: "React",
-        image: "/projects/spotify-clone-refactor.webp",
+        image: `${import.meta.env.BASE_URL}projects/spotify-clone-refactor.webp`,
         imageAlt: "Anteprima dell'interfaccia Spotify Clone Refactor",
         shortDescription:
             "Refactoring di un'interfaccia musicale ispirata a Spotify, ricostruita con React, TypeScript e CSS puro.",
@@ -233,7 +235,7 @@ export const projects: Project[] = [
         slug: "netflix-react",
         title: "Netflix React",
         category: "React",
-        image: "/projects/netflix-react.webp",
+        image: `${import.meta.env.BASE_URL}projects/netflix-react.webp`,
         imageAlt: "Anteprima dell'interfaccia Netflix React",
         shortDescription:
             "Web app ispirata a Netflix per esplorare film, cercare titoli e gestire recensioni tramite API.",
@@ -246,7 +248,13 @@ export const projects: Project[] = [
             "Creazione ed eliminazione di recensioni tramite API Epicode",
             "Stati vuoti ed errori gestiti con messaggi dedicati",
         ],
-        technologies: ["React", "JavaScript", "Bootstrap", "OMDb API", "Epicode Comments API"],
+        technologies: [
+            "React",
+            "JavaScript",
+            "Bootstrap",
+            "OMDb API",
+            "Epicode Comments API",
+        ],
         githubUrl: "https://github.com/Lokill0/netflix-react",
         liveUrl: "https://lokill0.github.io/netflix-react/",
     },
@@ -255,7 +263,7 @@ export const projects: Project[] = [
         slug: "spacenews-react-ts",
         title: "SpaceNews TS",
         category: "React",
-        image: "/projects/spacenews-react-ts.webp",
+        image: `${import.meta.env.BASE_URL}projects/spacenews-react-ts.webp`,
         imageAlt: "Anteprima dell'applicazione SpaceNews TS",
         shortDescription:
             "Applicazione React TypeScript per leggere le ultime notizie aerospaziali e salvare gli articoli preferiti.",
@@ -269,7 +277,14 @@ export const projects: Project[] = [
             "Stati di caricamento ed errore durante le richieste API",
             "Tipi TypeScript dedicati per articoli e risposte API",
         ],
-        technologies: ["React", "TypeScript", "Vite", "React Router", "Spaceflight News API", "CSS"],
+        technologies: [
+            "React",
+            "TypeScript",
+            "Vite",
+            "React Router",
+            "Spaceflight News API",
+            "CSS",
+        ],
         githubUrl: "https://github.com/Lokill0/spacenews-react-ts",
     },
     {
@@ -277,7 +292,7 @@ export const projects: Project[] = [
         slug: "meteo-app-react",
         title: "Meteo App React",
         category: "React",
-        image: "/projects/meteo-app-react.webp",
+        image: `${import.meta.env.BASE_URL}projects/meteo-app-react.webp`,
         imageAlt: "Anteprima dell'applicazione Meteo App React",
         shortDescription:
             "Applicazione meteo React con temi dinamici, città preferite e dettagli aggiornati in tempo reale.",

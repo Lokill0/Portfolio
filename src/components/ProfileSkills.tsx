@@ -7,7 +7,7 @@ import {
 
 const skillCategories: SkillCategory[] = [
   "Frontend",
-  "Dati API",
+  "Dati e API",
   "Strumenti",
   "Altri Linguaggi",
 ];
@@ -138,7 +138,7 @@ export function ProfileSkills() {
 
             <a
               className="curriculum-button"
-              href="/curriculum-louis-pagliaro.pdf"
+              href={`${import.meta.env.BASE_URL}curriculum-louis-pagliaro.pdf`}
               download
             >
               Scarica il mio curriculum
