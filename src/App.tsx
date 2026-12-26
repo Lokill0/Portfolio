@@ -2,6 +2,7 @@ import PortfolioNavbar from "./components/PortfolioNavbar"
 import Hero from "./components/Hero"
 import { ProfileSkills } from "./components/ProfileSkills"
 import Projects from "./components/Projects"
+import Contacts from "./components/Contacts"
 
 function App() {
 
@@ -11,6 +12,7 @@ function App() {
       <Hero />
       <ProfileSkills />
       <Projects />
+      <Contacts />
     </>
   )
 }
