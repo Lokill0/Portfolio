@@ -1,75 +1,159 @@
-# React + TypeScript + Vite
+# 💜 Portfolio di Louis Pagliaro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfolio personale di **Louis Pagliaro**, Full Stack AI Developer in formazione con **Epicode**.
 
-Currently, two official plugins are available:
+Un'unica pagina responsive con tema scuro e accenti viola, pensata per presentare profilo, competenze, progetti e contatti in modo semplice e professionale.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Cosa contiene
 
-## React Compiler
+- 🎮 **Commit Snake**: mini-gioco interattivo nella Hero, ispirato ai contributi GitHub
+- 👤 **Profilo**: percorso Epicode, metodo di lavoro e disponibilità
+- 🧠 **Competenze**: stack interattivo con descrizioni, percentuali di avanzamento e autovalutazione
+- 🚀 **Progetti**: carosello responsive con modale di dettaglio
+- 📊 **Attività GitHub**: grafico reale dei contributi degli ultimi sei mesi
+- 📄 **Curriculum**: PDF scaricabile direttamente dal sito
+- 📬 **Contatti**: email, LinkedIn e GitHub
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tecnologie utilizzate
 
-## Expanding the ESLint configuration
+- React
+- TypeScript
+- Vite
+- Bootstrap e React-Bootstrap
+- CSS personalizzato
+- React Icons
+- GitHub Actions
+- GitHub Pages
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📂 Struttura del progetto
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```text
+portfolio-louis/
+├── .github/
+│   └── workflows/
+│       └── update-github-contributions.yml
+├── public/
+│   ├── data/
+│   │   └── github-contributions.json
+│   ├── projects/
+│   ├── curriculum-louis-pagliaro.pdf
+│   └── favicon.svg
+├── scripts/
+│   └── update-github-contributions.mjs
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── CommitSnake.tsx
+│   │   ├── Contacts.tsx
+│   │   ├── GitHubActivity.tsx
+│   │   ├── Hero.tsx
+│   │   ├── PortfolioNavbar.tsx
+│   │   ├── ProfileSkills.tsx
+│   │   └── Projects.tsx
+│   ├── data/
+│   │   └── portfolio.ts
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+└── vite.config.ts
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 🧩 Come è stato costruito
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Il portfolio è stato sviluppato un passaggio alla volta:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Creazione del progetto con Vite, React e TypeScript.
+2. Impostazione del tema scuro con accenti viola.
+3. Creazione della Navbar responsive.
+4. Sviluppo della Hero e del mini-gioco Commit Snake.
+5. Inserimento di Profilo, percorso Epicode e disponibilità.
+6. Creazione dello stack interattivo delle competenze.
+7. Aggiunta dei progetti con carosello, immagini e modale.
+8. Collegamento dell'attività GitHub reale.
+9. Automazione giornaliera dei contributi con GitHub Actions.
+10. Creazione della sezione Contatti e del footer.
+11. Controlli di accessibilità, responsive, sicurezza e build.
+12. Pubblicazione tramite GitHub Pages.
 
+Ogni sezione è stata verificata su localhost prima di passare alla successiva.
+
+## 🚀 Progetti presentati
+
+| Progetto | Descrizione |
+| --- | --- |
+| Spotify Clone Refactor | Refactoring di un'interfaccia musicale con React, TypeScript e API Deezer |
+| Netflix React | Catalogo cinematografico con ricerca, dettagli, trailer e recensioni |
+| SpaceNews TS | Notizie spaziali con React Router, pagina di dettaglio e preferiti |
+| Meteo App React | Applicazione meteo con città preferite e temi dinamici |
+
+## 📈 Attività GitHub
+
+I contributi vengono recuperati automaticamente ogni giorno tramite **GitHub Actions** e salvati in:
+
+```text
+public/data/github-contributions.json
 ```
+
+Il sito legge soltanto il file JSON generato. Nessun token viene inserito o esposto nel frontend.
+
+## ♿ Accessibilità
+
+Il portfolio include:
+
+- navigazione da tastiera;
+- focus visibile;
+- etichette ARIA per pulsanti e collegamenti con sole icone;
+- modale progetto chiudibile con pulsante, clic sullo sfondo e tasto `Esc`;
+- ritorno del focus alla card dopo la chiusura della modale;
+- rispetto di `prefers-reduced-motion`;
+- layout responsive per desktop, tablet e telefono.
+
+## 🔐 Sicurezza e privacy
+
+- Nessun token o segreto nel frontend.
+- File `.env` esclusi tramite `.gitignore`.
+- Collegamenti esterni aperti con `rel="noreferrer"`.
+- Nessun sistema di tracciamento aggiunto.
+- Dati personali pubblicati limitati a quelli presenti nel curriculum e nei profili professionali.
+
+## ▶️ Avvio locale
+
+Installa le dipendenze:
+
+```powershell
+npm install
+```
+
+Avvia il server di sviluppo:
+
+```powershell
+npm run dev
+```
+
+Crea la build di produzione:
+
+```powershell
+npm run build
+```
+
+## 🌱 Miglioramenti futuri
+
+- Anteprima 3D di Commit Snake con apertura in modale
+- Pagine dedicate per i singoli progetti
+- Filtro dei progetti per tecnologia
+- Nuovi progetti Python e C++
+- README dedicato per ogni progetto presentato
+- Ottimizzazione e riorganizzazione del CSS
+- Aggiornamento continuo di competenze, progetti e curriculum
+
+## 📬 Contatti
+
+- 💻 GitHub: https://github.com/Lokill0
+- 💼 LinkedIn: https://www.linkedin.com/in/louis-pagliaro-63826a253
+- 📧 Email: louispglr@gmail.com
+
+---
+
+Costruito durante il percorso **Full Stack AI Developer** con Epicode.
